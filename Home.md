@@ -2,3 +2,4 @@ Welcome to the hyf-javascript wiki!
 Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other Javascript solutions that I find useful for my further work.
 
 * [Basic JavaScript: Assignment with a Returned Value](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Assignment-with-a-Returned-Value)
+* [Comparisons with the Logical Or Operator ( | | )](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Comparisons-with-the-Logical-Or-Operator)
