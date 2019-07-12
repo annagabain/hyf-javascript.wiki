@@ -3,3 +3,4 @@ Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other J
 
 * [Basic JavaScript: Assignment with a Returned Value](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Assignment-with-a-Returned-Value)
 * [Comparisons with the Logical Or Operator ( | | )](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Comparisons-with-the-Logical-Or-Operator)
+* [Console Log Without *If* Statement in One Line!](#)
