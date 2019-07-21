@@ -1,3 +1,4 @@
+14 July 2019 Lecture Summary .this
 summary of today - by Jakob
 
 this in objects. points to the instance of the object that the function is called on.
