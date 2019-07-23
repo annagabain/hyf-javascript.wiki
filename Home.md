@@ -6,3 +6,4 @@ Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other J
 * [Console Log Without **If** Statement in One Line!](https://github.com/AaaaT/hyf-javascript/wiki/Console-Log-Without-*If*-Statement-in-One-Line!)
 * [navigation_underlining_current_menu_item](https://github.com/AaaaT/hyf-javascript/wiki/navigation_underlining_current_menu_item_by_Jakob)
 * [How to use--->>  .this](https://github.com/AaaaT/hyf-javascript/wiki/How-to-use-.this)
+* [Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements)
