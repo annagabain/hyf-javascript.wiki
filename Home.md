@@ -7,4 +7,4 @@ Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other J
 * [navigation_underlining_current_menu_item](https://github.com/AaaaT/hyf-javascript/wiki/navigation_underlining_current_menu_item_by_Jakob)
 * [How to use--->>  .this](https://github.com/AaaaT/hyf-javascript/wiki/How-to-use-.this)
 * [Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements)
-* [Summing-up-all-the-numbers-inside-an-Array](https://github.com/AaaaT/hyf-javascript/wiki/Summing-up-all-the-numbers-inside-an-Array)
+* [Summing up all the Numbers inside an Array](https://github.com/AaaaT/hyf-javascript/wiki/Summing-up-all-the-numbers-inside-an-Array)
