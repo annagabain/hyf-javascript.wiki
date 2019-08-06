@@ -5,13 +5,10 @@ let myObj = {
 };
 
 function checkObj(checkProp) {
-  // Your Code Here
   if (myObj.hasOwnProperty(checkProp)==true) {return myObj[checkProp]}
-    
   else{
   return "Not Found"}
-
 }
 
-// Test your code by modifying these values
+// Test the code by modifying these values
 checkObj("house");
