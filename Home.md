@@ -9,3 +9,4 @@ Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other J
 * [Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Adding-a-Default-Option-in-Switch-Statements)
 * [Summing up all the Numbers inside an Array](https://github.com/AaaaT/hyf-javascript/wiki/Summing-up-all-the-numbers-inside-an-Array)
 * [Testing Objects for Properties](https://github.com/AaaaT/hyf-javascript/wiki/Testing-Objects-for-Properties)
+* [Built in Objects in JS-Math, String, Date, Number](https://github.com/AaaaT/hyf-javascript/wiki/Built-in-Objects-in-JS---Math,-String,-Date,-Number)
