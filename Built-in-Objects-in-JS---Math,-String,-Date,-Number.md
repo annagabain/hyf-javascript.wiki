@@ -12,3 +12,7 @@ greeting = greeting.toLowerCase(); //heja!
 greeting= greeting.toUpperCase(); //HEJA!
 console.log(greeting)
 
+let myNumber = 0/0;
+console.log(myNumber); //NAN
+let newNumber = 0/0;
+console.log(Number.isNaN (newNumber)); // true
