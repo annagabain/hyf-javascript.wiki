@@ -1,9 +1,9 @@
-As we searched for a way to cooperate and write live-code online we came up with the following method:
+As we searched for a way to cooperate and write live-code online, we came up with the following method:
 
 
-Audio: Skype or Slack (group) call
-Screen Share: Hangouts or Skype 
-Code Editing: VS Studio Code
+**Audio: Skype or Slack (group) call**
+**Screen Share: Hangouts or Skype **
+**Code Editing: VS Studio Code**
 
 Requirments: 
 -Install Skype, login and add a contact with Skype ID
