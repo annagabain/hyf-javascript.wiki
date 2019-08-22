@@ -1,7 +1,7 @@
 # Welcome to the hyf-javascript wiki!
 ### Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other Javascript solutions that I find useful for my further work.
 ---------------------------------------------
-* [The Most Effective Online Coworking Method](https://github.com/AaaaT/hyf-javascript/wiki/The-Most-Effective-Online-Coworking-Method-that-Worked-for-Us)
+* [The Most Effective Online Coworking Method](https://github.com/AaaaT/hyf-javascript/wiki/The-Most-Effective-Live-Coworking-Method-that-Worked-for-Us)
 ---------------------------------------------
 
 * [Basic JavaScript: Assignment with a Returned Value](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Assignment-with-a-Returned-Value)
