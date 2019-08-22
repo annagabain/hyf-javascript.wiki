@@ -9,8 +9,10 @@ As we searched for a way to cooperate and write live-code online, we came up wit
 
 Requirments:
  
--Install Skype, login and add a contact with Skype ID
+-Install Skype, log in and add a contact with Skype ID, make a call (add more than 2 participants, if necessary), share screen(not tested with multiple participants).
 
--You need a gmail acount to be able to use Hangouts, make a call, share the screen
+-In case using Slack, log in, find the participan, make a call.
 
--Install VS Studio Code by installing the Live Share extension, join collaboration session via provided link (or share a link of your workspace), participate as a guest or log in with Github or Microsoft account to be able to edit the code as well(recommended)
+-You need a gmail acount to be able to use Hangouts, log in, make a call, share the screen.
+
+-Install VS Studio Code together with the Live Share extension (available in extensions men in VS), join collaboration session via provided link (or share a link of your workspace via Slack or Skype), participate as a guest or log in with Github or Microsoft account to be able to edit the code as well(recommended).
