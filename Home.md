@@ -14,3 +14,4 @@
 * [Testing Objects for Properties](https://github.com/AaaaT/hyf-javascript/wiki/Testing-Objects-for-Properties)
 * [Built in Objects in JS-Math, String, Date, Number](https://github.com/AaaaT/hyf-javascript/wiki/Built-in-Objects-in-JS---Math,-String,-Date,-Number)
 * [Array Push with For Loop](https://github.com/AaaaT/hyf-javascript/wiki/Array-Push-with-For-Loop)
+* [Try and Catch (Async Function)](https://github.com/AaaaT/hyf-javascript/wiki/Try-and-Catch-(Async-Function))
