@@ -1,4 +1,5 @@
 //SIMPLE PRACTICE
+
 async function fetchAndRender(url) {
     try {
         const data = await fetchJSON(url);
@@ -17,7 +18,9 @@ async function fetchAndRender(url) {
       });
   }
   
+
 //MORE COMPLEX PRACTICE
+
 async function fetchAndRender(url, otherUrl) {
     try {
         const data = await fetchJSON(url);
