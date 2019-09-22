@@ -2,6 +2,7 @@
 ### Here I collect some of my Basic Javascript (FreeCodeecamp) excercies and other Javascript solutions that I find useful for my further work.
 ---------------------------------------------
 * [The Most Effective Online Coworking Method](https://github.com/AaaaT/hyf-javascript/wiki/The-Most-Effective-Live-Coworking-Method-that-Worked-for-Us)
+[How_to_JSON_parse_from_Freecodecamp_downloads](https://github.com/AaaaT/hyf-javascript/tree/master/SomeOfMy_FreeCodeCampSolutions/How_to_JSON_parse_from_Freecodecamp_downloads)
 ---------------------------------------------
 
 * [Basic JavaScript: Assignment with a Returned Value](https://github.com/AaaaT/hyf-javascript/wiki/Basic-JavaScript:-Assignment-with-a-Returned-Value)
